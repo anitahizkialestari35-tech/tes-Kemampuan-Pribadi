@@ -1,0 +1,16 @@
+.env
+
+
+# Informasi Umum Aplikasi
+APP_TITLE=API tes kemampuan pribad cpns bumn bums
+APP_DESCRIPTION=Aplikasi untuk menguji kemampuan pribadi cpns bumn bums.
+APP_VERSION=1.0.0
+
+# CORS (misalnya frontend dijalankan di http://localhost:5173 atau domain deploy)
+FRONTEND_ORIGIN=http://localhost:5173
+
+# Folder statis (opsional, untuk file frontend atau file hasil generate QR)
+STATIC_FOLDER=static
+GENERATED_FOLDER=generated
+
+# Pengaturan lainnya bisa ditambahkan nanti

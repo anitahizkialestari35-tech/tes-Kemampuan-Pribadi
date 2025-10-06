@@ -1,0 +1,10 @@
+
+# File: .replit
+run = "sh start.sh"
+
+
+# Menentukan environment variable PORT yang otomatis dipakai Replit
+PORT = "8000"
+
+
+

@@ -1,0 +1,123 @@
+[
+    {
+      "id": 1,
+      "teks_soal": "Semua A adalah B. Sebagian A adalah C. Maka....",
+      "pilihan": {
+        "A": "Semua A yang bukan C adalah B",
+        "B": "Semua A adalah B dan C",
+        "C": "Semua C adalah B",
+        "D": "Sebagian C yang bukan B adalah A",
+        "E": "Sebagian yang bukan C di A adalah B"
+      },
+      "jawaban_benar": "A"
+    },
+    {
+      "id": 2,
+      "teks_soal": "Semua kendaraan memiliki roda. Sebagian yang memiliki roda bisa berjalan. Maka....",
+      "pilihan": {
+        "A": "Sebagian roda bisa berjalan",
+        "B": "Sebagian kendaraan bisa berjalan",
+        "C": "Semua kendaraan bisa berjalan",
+        "D": "Sebagian roda untuk berjalan",
+        "E": "Semua yang berjalan adalah kendaraan"
+      },
+      "jawaban_benar": "B"
+    },
+    {
+      "id": 3,
+      "teks_soal": "Semua yang sekolah akan pandai. Sebagian yang sekolah suka berorganisasi. Maka...",
+      "pilihan": {
+        "A": "Semua yang sekolah akan pandai dan suka berorganisasi",
+        "B": "Semua yang berorganisasi akan suka sekolah",
+        "C": "Sebagian yang sekolah akan pandai tapi tidak suka berorganisasi",
+        "D": "Sebagian besar yang pandai suka bersekolah",
+        "E": "Sebagian yang sekolah tidak akan pandai dan tidak suka berorganisasi"
+      },
+      "jawaban_benar": "C"
+    },
+    {
+      "id": 4,
+      "teks_soal": "Semua atlet sedang berlari di lapangan. Vira sedang memotret di lapangan. Maka....",
+      "pilihan": {
+        "A": "Vira adalah fotografer",
+        "B": "Vira memotret atlet",
+        "C": "Atlet di lapangan dipotret Vira",
+        "D": "Vira bukan atlet",
+        "E": "Vira akan berlari di lapangan"
+      },
+      "jawaban_benar": "D"
+    },
+    {
+      "id": 5,
+      "teks_soal": "Sebagian X adalah Y. Y bukan V. V adalah W. Semua Y, V, W adalah X. Maka pernyataan yang salah adalah....",
+      "pilihan": {
+        "A": "Sebagian V adalah W",
+        "B": "Sebagian X bukan V, bukan W, bukan Y",
+        "C": "Semua W adalah X",
+        "D": "Semua V adalah X",
+        "E": "Semua Y adalah X"
+      },
+      "jawaban_benar": "A"
+    },
+    {
+      "id": 6,
+      "teks_soal": "Jika jalan macet maka pasar ramai. Jika penjual menganggur maka pasar tidak ramai. Jadi....",
+      "pilihan": {
+        "A": "Jika jalan macet maka penjual menganggur",
+        "B": "Jika jalan macet maka penjual tidak menganggur",
+        "C": "Jika pasar tidak ramai maka penjual tidak repot",
+        "D": "Jika penjual tidak menganggur maka jalan tidak macet",
+        "E": "Jika jalan tidak macet maka pasar tidak ramai"
+      },
+      "jawaban_benar": "B"
+    },
+    {
+      "id": 7,
+      "teks_soal": "Semua pegunungan memiliki banyak pohon. Sebagian pegunungan dapat dikunjungi. Maka....",
+      "pilihan": {
+        "A": "Semua pegunungan tidak dapat dikunjungi",
+        "B": "Tidak semua pegunungan memiliki banyak pohon",
+        "C": "Semua pegunungan yang dapat dikunjungi memiliki banyak pohon",
+        "D": "Semua yang tidak banyak pohon dapat dikunjungi",
+        "E": "Sebagian pegunungan yang tidak memiliki banyak pohon dapat dikunjungi"
+      },
+      "jawaban_benar": "C"
+    },
+    {
+      "id": 8,
+      "teks_soal": "Jika berkunjung ke Jogja maka harus datang ke keraton. Jika datang ke keraton maka harus menggunakan belangkon. Jadi....",
+      "pilihan": {
+        "A": "Semua yang tidak pergi ke Jogja tidak harus datang ke keraton",
+        "B": "Sebagian yang datang ke keraton menggunakan belangkon",
+        "C": "Semua yang menggunakan belangkon telah mengunjungi Jogja",
+        "D": "Semua yang berkunjung ke Jogja harus menggunakan belangkon",
+        "E": "Sebagian yang berkunjung ke Jogja akan datang ke keraton"
+      },
+      "jawaban_benar": "D"
+    },
+    {
+      "id": 9,
+      "teks_soal": "Lexi selalu berkunjung ke luar negri. Rio diajak berlibur oleh Lexi. Maka....",
+      "pilihan": {
+        "A": "Lexi selalu mengajak berlibur",
+        "B": "Liburan Lexi ke luar negri",
+        "C": "Rio selalu diajak liburan",
+        "D": "Tidak ada liburan yang tidak ke luar negri",
+        "E": "Rio diajak Lexi ke luar negeri"
+      },
+      "jawaban_benar": "E"
+    },
+    {
+      "id": 10,
+      "teks_soal": "Ada murid yang memilih belajar. Yang memilih belajar tidak malas. Maka....",
+      "pilihan": {
+        "A": "Ada murid yang tidak malas",
+        "B": "Semua murid tidak malas",
+        "C": "Ada murid yang malas",
+        "D": "Semua murid memilih belajar",
+        "E": "Semua murid belajar dengan malas"
+      },
+      "jawaban_benar": "A"
+    }
+  ]
+  

@@ -1,0 +1,13 @@
+{
+  "silogisme-10-02ae6319-2b71-4712-bd57-dca0266e7f51": {
+    "kategori": "silogisme",
+    "level": "10",
+    "total_soal": 10,
+    "durasi_menit": 9,
+    "soal_selesai": 1,
+    "benar": 1,
+    "salah": 1,
+    "status": "running",
+    "waktu_digunakan": 4
+  }
+}
